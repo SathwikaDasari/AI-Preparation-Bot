@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Joins",
+    "concept": "SQL JOINs",
+    "explanation": "JOINs combine rows from multiple tables using related columns, allowing you to analyze connected data.",
+    "beginner_explanation": "It is like matching pieces from two tables using a shared key.",
+    "example": "Use JOIN to combine customer details with their orders in one query.",
+    "interview_tip": "Mention INNER JOIN for matched rows and OUTER JOIN for optional relationships.",
+    "related_topics": [
+      "Normalization",
+      "Keys"
+    ]
+  },
+  {
+    "topic": "Keys",
+    "concept": "Primary and Foreign Keys",
+    "explanation": "Primary keys uniquely identify rows and foreign keys link rows across tables to maintain relationships.",
+    "beginner_explanation": "A primary key is a unique ID; a foreign key points to that ID in another table.",
+    "example": "An order table uses a customer_id foreign key to refer to a customer record.",
+    "interview_tip": "Explain how keys enforce data integrity in relational databases.",
+    "related_topics": [
+      "Joins",
+      "Normalization"
+    ]
+  },
+  {
+    "topic": "Normalization",
+    "concept": "Database Normalization",
+    "explanation": "Normalization organizes tables to reduce redundancy and ensure consistent data using rules like 1NF, 2NF, and 3NF.",
+    "beginner_explanation": "It means arranging your data so each fact is stored in one place.",
+    "example": "Split customer and order data into separate tables rather than repeating customer details for every order.",
+    "interview_tip": "Talk about why normalized schemas are easier to maintain and query.",
+    "related_topics": [
+      "Keys",
+      "Database Design"
+    ]
+  }
+]

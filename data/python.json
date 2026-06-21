@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "OOP",
+    "concept": "Polymorphism",
+    "explanation": "Polymorphism allows the same method to behave differently depending on the object that uses it.",
+    "beginner_explanation": "It means many forms: the same action has different outcomes in different situations.",
+    "example": "A remote control can operate a TV or a speaker, but the same button press adapts to the device.",
+    "interview_tip": "Explain how method overriding and dynamic dispatch help in writing flexible code.",
+    "related_topics": [
+      "Inheritance",
+      "Abstraction"
+    ]
+  },
+  {
+    "topic": "Exception Handling",
+    "concept": "Python Exception Handling",
+    "explanation": "Python uses try, except, finally, and raise to manage errors without crashing programs.",
+    "beginner_explanation": "It catches a mistake and gives the program a chance to respond gracefully.",
+    "example": "When reading a file, you can catch missing file errors and show a user-friendly message.",
+    "interview_tip": "Mention why handling exceptions improves reliability in placement-quality applications.",
+    "related_topics": [
+      "File I/O",
+      "Debugging"
+    ]
+  },
+  {
+    "topic": "Basics",
+    "concept": "List Comprehension",
+    "explanation": "A list comprehension creates a new list by applying an expression to items from an iterable in a compact way.",
+    "beginner_explanation": "It is a short way to build a list from another list or range.",
+    "example": "Use [x*2 for x in numbers] to make a doubled list from numbers.",
+    "interview_tip": "Use list comprehensions to show clean and idiomatic Python code.",
+    "related_topics": [
+      "Iterators",
+      "Generators"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+
+Interview Report
+===============
+
+User: sathwika
+Domain: Java
+Topic: OOP
+Category: Needs more practice
+Taken at: 2026-06-21 13:13:13
+
+Strong Areas:
+None
+
+Needs More Practice:
+- OOP: 1 weak question(s)
+
+Coach Feedback:
+You are making progress, and with focused practice on the areas above, your interview readiness will improve quickly.
+
+Question Details:
+1. What is polymorphism in Java?
+   Topic: OOP
+

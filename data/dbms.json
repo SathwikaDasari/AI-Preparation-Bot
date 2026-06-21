@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "ACID Properties",
+    "concept": "ACID in Databases",
+    "explanation": "ACID stands for Atomicity, Consistency, Isolation, and Durability, which ensure reliable transactions.",
+    "beginner_explanation": "It means transactions are safe, consistent, and recoverable.",
+    "example": "A bank transfer either completes fully or doesn't happen at all.",
+    "interview_tip": "Talk about how ACID protects data integrity in real systems.",
+    "related_topics": [
+      "Transactions",
+      "Database Design"
+    ]
+  },
+  {
+    "topic": "Indexing",
+    "concept": "Database Indexing",
+    "explanation": "Indexes speed up query performance by creating quick lookup paths for table columns.",
+    "beginner_explanation": "It is like an index in a book for faster searching.",
+    "example": "An index on customer_id helps queries find customer orders quickly.",
+    "interview_tip": "Mention trade-offs between faster reads and slower writes.",
+    "related_topics": [
+      "Query Optimization",
+      "Schema Design"
+    ]
+  },
+  {
+    "topic": "Transactions",
+    "concept": "Database Transactions",
+    "explanation": "A transaction is a group of operations that succeed or fail together to keep the database consistent.",
+    "beginner_explanation": "It is like a single ticket that either fully goes through or is canceled.",
+    "example": "Saving an order and reducing stock should both happen together or not at all.",
+    "interview_tip": "Explain commit, rollback, and isolation levels clearly.",
+    "related_topics": [
+      "ACID",
+      "Concurrency"
+    ]
+  }
+]

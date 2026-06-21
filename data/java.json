@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "OOP",
+    "concept": "Polymorphism",
+    "explanation": "Polymorphism allows the same method name to work with different object types and produce different behaviors.",
+    "beginner_explanation": "It means one name, many forms: the same action can adapt depending on the object.",
+    "example": "A shape.draw() call makes a circle draw itself differently than a square.",
+    "interview_tip": "Talk about method overriding, interfaces, and runtime behavior in Java.",
+    "related_topics": [
+      "Inheritance",
+      "Interfaces"
+    ]
+  },
+  {
+    "topic": "Exception Handling",
+    "concept": "Java Exception Handling",
+    "explanation": "Java separates normal code flow from error handling using try, catch, finally, throw, and throws.",
+    "beginner_explanation": "It helps your program handle problems without crashing suddenly.",
+    "example": "Use try/catch around file reading so the app can notify the user if the file is missing.",
+    "interview_tip": "Share why checked exceptions matter and when to use custom exceptions.",
+    "related_topics": [
+      "Try/Catch",
+      "Custom Exceptions"
+    ]
+  },
+  {
+    "topic": "Collections",
+    "concept": "ArrayList vs LinkedList",
+    "explanation": "ArrayList is backed by an array and is faster for random access, while LinkedList is better for frequent insertions and deletions.",
+    "beginner_explanation": "ArrayList is like an array; LinkedList is like a chain of nodes.",
+    "example": "Use ArrayList when you need quick access by index, and LinkedList when you modify the list often.",
+    "interview_tip": "Explain trade-offs in performance and when to choose each collection.",
+    "related_topics": [
+      "Collections Framework",
+      "Data Structures"
+    ]
+  }
+]

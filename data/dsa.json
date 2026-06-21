@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Arrays",
+    "concept": "Linear Search",
+    "explanation": "Linear search checks each element in an array until it finds the target.",
+    "beginner_explanation": "It is like looking through a list one item at a time.",
+    "example": "Scan a list of names until you find the one you need.",
+    "interview_tip": "Explain when linear search is appropriate and its O(n) cost.",
+    "related_topics": [
+      "Binary Search",
+      "Complexity"
+    ]
+  },
+  {
+    "topic": "Strings",
+    "concept": "Two-Pointer String Reversal",
+    "explanation": "Reverse a string by swapping characters from both ends towards the middle.",
+    "beginner_explanation": "Move two markers inward while swapping letters to flip the string.",
+    "example": "Reverse 'code' to become 'edoc' by swapping the first and last letters.",
+    "interview_tip": "Mention space-efficient in-place reversal when discussing strings.",
+    "related_topics": [
+      "Pointers",
+      "Array Manipulation"
+    ]
+  },
+  {
+    "topic": "Stacks",
+    "concept": "Stack vs Queue",
+    "explanation": "A stack is LIFO and a queue is FIFO; they differ in how elements are added and removed.",
+    "beginner_explanation": "Stack is like a stack of plates; queue is like waiting in line.",
+    "example": "Undo actions use a stack; processing printer jobs uses a queue.",
+    "interview_tip": "Use real-world analogies to explain the difference clearly.",
+    "related_topics": [
+      "Data Structures",
+      "Algorithms"
+    ]
+  }
+]

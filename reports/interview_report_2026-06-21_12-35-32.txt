@@ -1,0 +1,26 @@
+
+Interview Report
+===============
+
+User: sathwika
+Domain: Java
+Topic: OOP
+Score: 0
+Percentage: 0.0%
+Category: Needs Improvement
+Taken at: 2026-06-21 12:35:32
+
+Weak Areas:
+- OOP: 1 weak question(s)
+
+Improvement Suggestions:
+- Review topic 'OOP' and practice additional questions to strengthen this area.
+- Focus on matching key technical terms and structuring your answer clearly.
+- Spend more time on core concepts, then revisit the same questions with detailed answers.
+
+Question Details:
+1. What is polymorphism in Java?
+   Topic: OOP
+   Score: 0/50
+   Matched: None
+

@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "IAM",
+    "concept": "AWS IAM",
+    "explanation": "IAM manages identities and access for AWS users, groups, and roles.",
+    "beginner_explanation": "It lets you control who can do what in your AWS account.",
+    "example": "Create roles for developers and administrators with specific access permissions.",
+    "interview_tip": "Mention least-privilege access and role-based permissions.",
+    "related_topics": [
+      "Security",
+      "Access Management"
+    ]
+  },
+  {
+    "topic": "S3",
+    "concept": "Amazon S3",
+    "explanation": "S3 is object storage for files, backups, and static assets with high durability.",
+    "beginner_explanation": "Think of it as a cloud folder for storing files safely.",
+    "example": "Store images and documents in S3 buckets for a web application.",
+    "interview_tip": "Explain use cases like hosting assets, backups, and data lakes.",
+    "related_topics": [
+      "Storage",
+      "Cloud Services"
+    ]
+  },
+  {
+    "topic": "VPC",
+    "concept": "AWS VPC",
+    "explanation": "A VPC isolates AWS resources in a virtual network, with subnets and routing controls.",
+    "beginner_explanation": "It is your own private cloud network inside AWS.",
+    "example": "Create private subnets for databases and public subnets for web servers.",
+    "interview_tip": "Describe why VPC design is important for security and scalability.",
+    "related_topics": [
+      "Networking",
+      "Security"
+    ]
+  }
+]
